@@ -1,0 +1,6 @@
+{
+  "name": "Fedstudy",
+  "description": "Aprende cualquier tema al estilo de Duolingo. Sube PDFs, texto e imágenes de tus notas, gana XP y equipa accesorios a tu mascota Fedstudy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
